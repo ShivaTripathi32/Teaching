@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Disha Classes - Coaching Centre, Ghaziabad</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="#home" class="logo">Disha Classes</a>
+    <button id="menuToggle" class="menu-toggle" aria-label="Open menu">☰</button>
+    <nav id="navLinks" class="nav-links">
+      <a href="#courses">Courses</a>
+      <a href="#fees">Fees</a>
+      <a href="#toppers">Toppers</a>
+      <a href="#faq">FAQ</a>
+      <a href="#enquiry" class="nav-cta">Enquire</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <h1>Small batches. Daily doubt sessions. Real results.</h1>
+      <p>Coaching for Class 9 to 12 and JEE, in the heart of Ghaziabad.</p>
+      <a href="#enquiry" class="btn">Book a free demo class</a>
+    </section>
+
+    <!-- COURSES -->
+    <section id="courses" class="section">
+      <h2>Our courses</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Foundation (Class 9-10)</h3>
+          <p>Maths and Science with weekly tests.</p>
+          <p class="meta">12 months · 20 students per batch</p>
+        </article>
+        <article class="card">
+          <h3>PCM (Class 11-12)</h3>
+          <p>Physics, Chemistry and Maths for boards.</p>
+          <p class="meta">12 months · 25 students per batch</p>
+        </article>
+        <article class="card">
+          <h3>JEE Main + Advanced</h3>
+          <p>Concept classes plus a full test series.</p>
+          <p class="meta">18 months · 30 students per batch</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FEE CALCULATOR -->
+    <section id="fees" class="section alt">
+      <h2>Fee calculator</h2>
+      <div class="calc">
+        <label for="course">Course</label>
+        <select id="course">
+          <option value="0">Choose a course</option>
+          <option value="2500">Foundation - ₹2,500 / month</option>
+          <option value="3500">PCM - ₹3,500 / month</option>
+          <option value="5000">JEE - ₹5,000 / month</option>
+        </select>
+
+        <label for="months">Number of months</label>
+        <input type="number" id="months" min="1" max="18" value="6">
+
+        <button id="calcBtn" class="btn">Calculate fee</button>
+        <p id="result" class="result"></p>
+      </div>
+    </section>
+
+    <!-- WHY US -->
+    <section class="section">
+      <h2>Why students join us</h2>
+      <ul class="points">
+        <li>Maximum 30 students in a batch, so every doubt gets answered.</li>
+        <li>Weekly tests with a printed report for parents.</li>
+        <li>Teachers with 8+ years of teaching experience.</li>
+      </ul>
+    </section>
+
+    <!-- TOPPERS -->
+    <section id="toppers" class="section alt">
+      <h2>Our toppers</h2>
+      <div class="grid">
+        <blockquote class="card"><strong>Riya Sharma, 96.4% (Class 12)</strong><p>Doubt sessions every evening helped me fix my weak chapters.</p></blockquote>
+        <blockquote class="card"><strong>Aman Verma, JEE Main 98.1 percentile</strong><p>The test series felt just like the real exam.</p></blockquote>
+        <blockquote class="card"><strong>Sneha Gupta, 94% (Class 10)</strong><p>Weekly tests made me stop leaving revision to the last week.</p></blockquote>
+      </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section id="faq" class="section">
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q">Can I attend a demo class first?</button>
+          <div class="faq-a"><p>Yes. The first class is free. Fill the enquiry form to book a slot.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">What are the batch timings?</button>
+          <div class="faq-a"><p>Morning batch 7-10 am and evening batch 4-8 pm, Monday to Saturday.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Can fees be paid in instalments?</button>
+          <div class="faq-a"><p>Yes. You can pay monthly or quarterly. Pay 6 months or more at once and get 10% off.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENQUIRY FORM -->
+    <section id="enquiry" class="section alt">
+      <h2>Enquire now</h2>
+      <form id="enquiryForm" class="form" novalidate>
+        <label for="name">Student name</label>
+        <input type="text" id="name">
+        <small class="error" id="nameErr"></small>
+
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" placeholder="10-digit mobile number">
+        <small class="error" id="phoneErr"></small>
+
+        <label for="email">Email</label>
+        <input type="email" id="email">
+        <small class="error" id="emailErr"></small>
+
+        <button type="submit" class="btn">Send enquiry</button>
+        <p id="formOk" class="ok"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>Disha Classes, Ghaziabad · © 2026</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
