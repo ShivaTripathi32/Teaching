@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fees | Disha Classes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo">Disha Classes</a>
+    <button id="menuToggle" class="menu-toggle" aria-label="Open menu">☰</button>
+    <nav id="navLinks" class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="fees.html" class="active">Fees</a>
+      <a href="results.html">Results</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <section class="page-head"><h1>Fee calculator</h1></section>
+  <main>
+
+    <section class="section">
+      <div class="calc">
+        <label for="course">Course</label>
+        <select id="course">
+          <option value="0">Choose a course</option>
+          <option value="2500">Foundation - ₹2,500 / month</option>
+          <option value="3500">PCM - ₹3,500 / month</option>
+          <option value="5000">JEE - ₹5,000 / month</option>
+        </select>
+        <label for="months">Number of months</label>
+        <input type="number" id="months" min="1" max="18" value="6">
+        <button id="calcBtn" class="btn">Calculate fee</button>
+        <p id="result" class="result"></p>
+        <p class="meta">Pay 6 months or more at once and get 10% off.</p>
+      </div>
+    </section>
+  </main>
+  <footer>Disha Classes, Ghaziabad · © 2026 · <a href="contact.html">Contact us</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
